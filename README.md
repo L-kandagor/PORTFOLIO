@@ -82,7 +82,7 @@ To update the portfolio with new projects or info:
 **Linda Jelagat**  
 📧 kandagor4@gmail.com  
 🐙 [GitHub](https://github.com/L-Kandagor)  
-💼 [LinkedIn](https://linkedin.com/in/your-profile)
+
 
 ---
 
